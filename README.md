@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="assets/banner.gif" width="100%" alt="Stan-Luo 的研究手记。Stay curious. Make things. 一只圆脸三花小猫正在歪头、眨眼、摆尾，抬起带肉垫的小爪打招呼。">
+  <picture>
+    <source srcset="assets/banner-v2.gif" type="image/gif">
+    <img src="assets/banner-poster.png" width="100%" alt="Stan-Luo 的研究手记。Stay curious. Make things. 一只圆脸三花小猫正在歪头、眨眼、摆尾，抬起带肉垫的小爪打招呼。">
+  </picture>
   <img src="assets/typing.gif" width="100%" alt="Exploring knowledge-grounded AI. Graphs, retrieval, evidence. Learning by building.">
 </p>
 
@@ -58,4 +61,7 @@
 
 <p align="center"><em>从一个问题出发，把证据、代码和体验慢慢做好。</em></p>
 
-<img src="assets/cat.gif" width="100%" alt="Small steps. Good questions. And a calico cat for company. 会歪头、动耳朵、眨眼、摆尾和举爪打招呼的三花猫研究助手。">
+<picture>
+    <source srcset="assets/cat-v2.gif" type="image/gif">
+    <img src="assets/cat-poster.png" width="100%" alt="Small steps. Good questions. And a calico cat for company. 会歪头、动耳朵、眨眼、摆尾和举爪打招呼的三花猫研究助手。">
+  </picture>
