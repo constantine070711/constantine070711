@@ -1,12 +1,12 @@
 <p align="center">
   <picture>
-    <source srcset="assets/banner-v2.gif" type="image/gif">
-    <img src="assets/banner-poster.png" width="100%" alt="Stan-Luo 的研究手记。Stay curious. Make things. 一只圆脸三花小猫正在歪头、眨眼、摆尾，抬起带肉垫的小爪打招呼。">
+    <source srcset="assets/banner-moon-v1.gif" type="image/gif">
+    <img src="assets/banner-moon-v1-poster.png" width="100%" alt="Stan-Luo 的研究手记。Stay curious. Make things. 柔光月亮下，一只圆脸三花小猫正在歪头、眨眼、摆尾和抬爪打招呼，周围的星光缓慢漂移、交替闪烁。">
   </picture>
   <img src="assets/typing.gif" width="100%" alt="Exploring knowledge-grounded AI. Graphs, retrieval, evidence. Learning by building.">
 </p>
 
-<img src="assets/about.png" width="100%" alt="Hi, I'm Stan-Luo. 围绕知识、证据与真实问题做研究和开发。关注知识图谱、RAG 与 Agent，也尝试小程序、桌面工具和创意编程。">
+<picture><source srcset="assets/about-twinkle-v1.gif" type="image/gif"><img src="assets/about-twinkle-v1-poster.png" width="100%" alt="Hi, I'm Stan-Luo. 围绕知识、证据与真实问题做研究和开发。关注知识图谱、RAG 与 Agent，也尝试小程序、桌面工具和创意编程。"></picture>
 
 🔎 **研究中的我** · 正在探索 **知识图谱、RAG 与 Agent 系统**，尤其关注医疗知识问答中的证据与可靠性。我想弄清楚：检索到的文本什么时候已经足够，什么时候值得补充图谱关系，以及依据不足时，系统怎样表达不确定性、限制回答。
 
@@ -14,7 +14,7 @@
 
 🎨 **好奇心的另一面** · 写代码之外，我也会尝试小游戏、程序动画和 AI 分镜创作。
 
-<img src="assets/research.png" width="100%" alt="研究兴趣：知识图谱与 RAG——可追溯的知识依据；医疗问答可靠性——证据融合、来源引用与不确定性；计算机视觉——目标检测、实验评估与误差分析。">
+<picture><source srcset="assets/research-twinkle-v1.gif" type="image/gif"><img src="assets/research-twinkle-v1-poster.png" width="100%" alt="研究兴趣：知识图谱与 RAG——可追溯的知识依据；医疗问答可靠性——证据融合、来源引用与不确定性；计算机视觉——目标检测、实验评估与误差分析。"></picture>
 
 <details open>
 <summary><b>💭 最近在思考 / Questions on my desk</b></summary>
@@ -28,8 +28,8 @@
 
 ### 📌 精选公开项目 / Open-source projects
 
-<a href="https://github.com/constantine070711/MedQA-KG-RAG"><img src="assets/medqa.png" width="49%" alt="MedQA-KG-RAG：医疗知识图谱与检索增强问答，使用 Neo4j、LightRAG、LangGraph。"></a>
-<a href="https://github.com/constantine070711/YOLO"><img src="assets/yolo.png" width="49%" alt="Helmet Detection：骑行头盔检测与误差分析，使用 Python、PyTorch、YOLOv8。"></a>
+<a href="https://github.com/constantine070711/MedQA-KG-RAG"><picture><source srcset="assets/medqa-twinkle-v1.gif" type="image/gif"><img src="assets/medqa-twinkle-v1-poster.png" width="49%" alt="MedQA-KG-RAG：医疗知识图谱与检索增强问答，使用 Neo4j、LightRAG、LangGraph。"></picture></a>
+<a href="https://github.com/constantine070711/YOLO"><picture><source srcset="assets/yolo-twinkle-v1.gif" type="image/gif"><img src="assets/yolo-twinkle-v1-poster.png" width="49%" alt="Helmet Detection：骑行头盔检测与误差分析，使用 Python、PyTorch、YOLOv8。"></picture></a>
 
 <details>
 <summary>📓 项目笔记 / Project notes</summary>
@@ -39,7 +39,7 @@
 
 </details>
 
-<img src="assets/explorations.png" width="100%" alt="更多探索：TripMate 真实地图与 AI 行程规划；Qt Desktop 设备通信与桌面工具；Health Data 医学数据与回归分析；Creative Coding 小游戏、程序动画与 AI 分镜尝试。这些是本地项目与探索记录，暂无公开项目链接。">
+<picture><source srcset="assets/explorations-twinkle-v1.gif" type="image/gif"><img src="assets/explorations-twinkle-v1-poster.png" width="100%" alt="更多探索：TripMate 真实地图与 AI 行程规划；Qt Desktop 设备通信与桌面工具；Health Data 医学数据与回归分析；Creative Coding 小游戏、程序动画与 AI 分镜尝试。这些是本地项目与探索记录，暂无公开项目链接。"></picture>
 
 <details>
 <summary><b>🧭 更多项目与探索 / Beyond the pinned repos</b></summary>
@@ -62,6 +62,6 @@
 <p align="center"><em>🌱 从一个问题出发，把证据、代码和体验慢慢做好。</em></p>
 
 <picture>
-    <source srcset="assets/cat-sleeping-v1.gif" type="image/gif">
-    <img src="assets/cat-sleeping-poster.png" width="100%" alt="Rest, then wonder. 三花猫盖着星星被子睡觉，鼻涕泡忽大忽小，被子随呼吸轻轻起伏。">
+    <source srcset="assets/cat-sleeping-glow-v1.gif" type="image/gif">
+    <img src="assets/cat-sleeping-glow-v1-poster.png" width="100%" alt="Rest, then wonder. 三花猫盖着星星被子睡觉，鼻涕泡忽大忽小，被子随呼吸轻轻起伏，身旁的星光缓慢漂移、闪烁。">
   </picture>
