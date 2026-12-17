@@ -12,7 +12,7 @@
 
 我的项目也延伸到真实场景：把地图与地点数据接入旅行规划小程序，用 C++ / Qt 做设备通信与桌面界面，用 Python 完成医学数据分析和目标检测实验。我喜欢把想法逐步做成可以运行、检查和改进的东西，也在学习怎样把工程中的问题转化成可检验的研究问题。
 
-写代码之外，我也会尝试小游戏、程序动画和 AI 分镜创作。这个主页里的三花猫，就是给这本研究手记安排的一位小助手。
+写代码之外，我也会尝试小游戏、程序动画和 AI 分镜创作。
 
 <img src="assets/research.png" width="100%" alt="研究兴趣：知识图谱与 RAG——可追溯的知识依据；医疗问答可靠性——证据融合、来源引用与不确定性；计算机视觉——目标检测、实验评估与误差分析。">
 
@@ -62,6 +62,6 @@
 <p align="center"><em>从一个问题出发，把证据、代码和体验慢慢做好。</em></p>
 
 <picture>
-    <source srcset="assets/cat-v2.gif" type="image/gif">
-    <img src="assets/cat-poster.png" width="100%" alt="Small steps. Good questions. And a calico cat for company. 会歪头、动耳朵、眨眼、摆尾和举爪打招呼的三花猫研究助手。">
+    <source srcset="assets/cat-sleeping-v1.gif" type="image/gif">
+    <img src="assets/cat-sleeping-poster.png" width="100%" alt="Rest, then wonder. 三花猫盖着星星被子睡觉，鼻涕泡忽大忽小，被子随呼吸轻轻起伏。">
   </picture>
